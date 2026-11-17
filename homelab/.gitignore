@@ -1,0 +1,10 @@
+# Never commit secrets or large binaries
+*.iso
+*.vhd
+*.vhdx
+*.qcow2
+*.key
+*.pfx
+*password*
+*secret*
+.env
