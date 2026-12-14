@@ -44,7 +44,7 @@ Domain: `samlab.internal`
 ## Progress
 
 - [x] **Week 1:** Proxmox install, storage layout, headless setup → [docs/01-proxmox-setup.md](docs/01-proxmox-setup.md)
-- [x] **Week 2:** Lab network (NAT bridge) and DC01: AD DS, DNS, DHCP → [docs/02-dc01-ad-dns-dhcp.md](docs/02-dc01-ad-dns-dhcp.md)
+- [x] **Week 2:** Lab network (NAT bridge) and DC01: AD DS, DNS, DHCP → [docs/02-dc01-ad-dns-dhcp.md](docs/02-dc01-ad-dns-dhcp.md)- Session 4: reverse DNS, manual records, DNS caches, DHCP exclusions → [docs/02b-dns-dhcp-practice.md](docs/02b-dns-dhcp-practice.md)
 - [ ] **Week 3:** OU design, users and groups, bulk provisioning with PowerShell
 - [ ] **Week 4:** Windows 11 client, domain join, Group Policy
 - [ ] **Week 5:** File server, NTFS/share permissions (AGDLP), drive mapping
